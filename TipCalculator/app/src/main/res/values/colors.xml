@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Original Colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Light Mode -->
+    <color name="background_color">#FAFAFC</color>
+    <color name="card_color">#F3DDE2</color>
+    <color name="text_color">#102D38</color>
+    <color name="accent_color">#914B68</color>
+    <color name="label_color">#914B68</color>
+    <color name="switch_color">#EBCFD7</color>
+
+</resources>

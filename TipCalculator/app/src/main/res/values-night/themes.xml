@@ -1,0 +1,28 @@
+
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Dark Mode Colors -->
+    <color name="background_color">#00232B</color>
+    <color name="card_color">#51464B</color>
+    <color name="text_color">#C5E7F4</color>
+    <color name="accent_color">#F3AFC8</color>
+    <color name="label_color">#F3B4C9</color>
+    <color name="switch_color">#F3AFC8</color>
+
+    <!-- Dark Mode Theme -->
+    <style name="Base.Theme.TipCalculator"
+        parent="Theme.Material3.DayNight.NoActionBar">
+
+        <item name="android:colorBackground">#00232B</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:navigationBarColor">#001B22</item>
+        <item name="android:statusBarColor">#00232B</item>
+        <item name="colorPrimary">#F3AFC8</item>
+        <item name="colorOnPrimary">#00232B</item>
+
+    </style>
+
+    <style name="Theme.TipCalculator"
+        parent="Base.Theme.TipCalculator" />
+
+</resources>

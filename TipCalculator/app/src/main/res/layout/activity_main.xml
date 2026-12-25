@@ -1,0 +1,130 @@
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_vertical"
+    android:padding="28dp"
+    android:background="@color/background_color">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Calculate Tip"
+        android:textSize="26sp"
+        android:textColor="@color/text_color"
+        android:layout_marginBottom="32dp" />
+
+    <!-- Bill Amount -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@color/card_color"
+        android:padding="14dp"
+        android:layout_marginBottom="32dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Bill Amount"
+            android:textSize="16sp"
+            android:textColor="@color/label_color" />
+
+        <EditText
+            android:id="@+id/billAmount"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter bill amount"
+            android:inputType="numberDecimal"
+            android:textSize="20sp"
+            android:textColor="@color/text_color"
+            android:textColorHint="@color/label_color"
+            android:backgroundTint="@color/accent_color" />
+    </LinearLayout>
+
+    <!-- Tip Percentage -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@color/card_color"
+        android:padding="14dp"
+        android:layout_marginBottom="32dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tip Percentage"
+            android:textSize="16sp"
+            android:textColor="@color/label_color" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="%"
+                android:textSize="26sp"
+                android:textStyle="bold"
+                android:textColor="@color/label_color"
+                android:layout_marginEnd="12dp" />
+
+            <EditText
+                android:id="@+id/tipPercentage"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="Enter percentage"
+                android:inputType="numberDecimal"
+                android:textSize="20sp"
+                android:textColor="@color/text_color"
+                android:textColorHint="@color/label_color"
+                android:backgroundTint="@color/accent_color" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Round Up Switch -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="45dp">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Round up tip?"
+            android:textSize="20sp"
+            android:textColor="@color/text_color" />
+
+        <Switch
+            android:id="@+id/roundUpSwitch"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:minWidth="65dp"
+            android:minHeight="48dp"
+            android:switchMinWidth="65dp"
+            android:showText="false"
+            android:thumbTint="@color/accent_color"
+            android:trackTint="@color/switch_color" />
+    </LinearLayout>
+
+    <!-- Tip Result -->
+    <TextView
+        android:id="@+id/tipResult"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Tip Amount: $0.00"
+        android:textSize="25sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:textColor="@color/text_color" />
+
+</LinearLayout>

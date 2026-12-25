@@ -1,0 +1,18 @@
+
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Light Mode Theme -->
+    <style name="Base.Theme.TipCalculator"
+        parent="Theme.Material3.DayNight.NoActionBar">
+
+        <item name="android:colorBackground">#FAFAFC</item>
+        <item name="android:statusBarColor">#FAFAFC</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="colorPrimary">#914B68</item>
+
+    </style>
+
+    <style name="Theme.TipCalculator"
+        parent="Base.Theme.TipCalculator" />
+
+</resources>
