@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Base.Theme.DiceRoller"
+        parent="Theme.Material3.DayNight.NoActionBar">
+
+        <item name="colorPrimary">#D0BCFF</item>
+        <item name="colorOnPrimary">#381E72</item>
+        <item name="colorSecondary">#D0BCFF</item>
+        <item name="android:windowBackground">#1C1B1F</item>
+        <item name="android:statusBarColor">#1C1B1F</item>
+        <item name="android:navigationBarColor">#1C1B1F</item>
+        <item name="android:windowLightStatusBar">false</item>
+
+    </style>
+
+    <style name="Theme.DiceRoller"
+        parent="Base.Theme.DiceRoller" />
+
+</resources>
