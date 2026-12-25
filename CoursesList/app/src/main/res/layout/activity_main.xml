@@ -1,0 +1,594 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/screen_background"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="7dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Daydream"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="@color/app_title"
+            android:layout_marginStart="7dp"
+            android:layout_marginTop="30dp"
+            android:layout_marginBottom="20dp"/>
+
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:columnCount="2"
+            android:useDefaultMargins="false">
+
+            <!-- Architecture -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="84dp"
+                android:layout_columnWeight="1"
+                android:layout_margin="3dp"
+                android:orientation="horizontal"
+                android:background="@drawable/course_card">
+
+                <ImageView
+                    android:layout_width="63dp"
+                    android:layout_height="84dp"
+                    android:src="@drawable/architecture"
+                    android:scaleType="centerCrop"/>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:gravity="center_vertical"
+                    android:orientation="vertical"
+                    android:padding="8dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Architecture"
+                        android:textSize="14sp"
+                        android:textColor="@color/course_text"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="✣ 58"
+                        android:textSize="14sp"
+                        android:textColor="@color/course_text"
+                        android:layout_marginTop="8dp"/>
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Automotive -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="84dp"
+                android:layout_columnWeight="1"
+                android:layout_margin="3dp"
+                android:orientation="horizontal"
+                android:background="@drawable/course_card">
+
+                <ImageView
+                    android:layout_width="63dp"
+                    android:layout_height="84dp"
+                    android:src="@drawable/automotive"
+                    android:scaleType="centerCrop"/>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:gravity="center_vertical"
+                    android:orientation="vertical"
+                    android:padding="8dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Automotive"
+                        android:textSize="14sp"
+                        android:textColor="@color/course_text"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="✣ 30"
+                        android:textSize="14sp"
+                        android:textColor="@color/course_text"
+                        android:layout_marginTop="8dp"/>
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Biology -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="84dp"
+                android:layout_columnWeight="1"
+                android:layout_margin="3dp"
+                android:orientation="horizontal"
+                android:background="@drawable/course_card">
+
+                <ImageView
+                    android:layout_width="63dp"
+                    android:layout_height="84dp"
+                    android:src="@drawable/biology"
+                    android:scaleType="centerCrop"/>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:gravity="center_vertical"
+                    android:orientation="vertical"
+                    android:padding="8dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Biology"
+                        android:textSize="14sp"
+                        android:textColor="@color/course_text"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="✣ 90"
+                        android:textSize="14sp"
+                        android:textColor="@color/course_text"
+                        android:layout_marginTop="8dp"/>
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Crafts -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="84dp"
+                android:layout_columnWeight="1"
+                android:layout_margin="3dp"
+                android:orientation="horizontal"
+                android:background="@drawable/course_card">
+
+                <ImageView
+                    android:layout_width="63dp"
+                    android:layout_height="84dp"
+                    android:src="@drawable/crafts"
+                    android:scaleType="centerCrop"/>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:gravity="center_vertical"
+                    android:orientation="vertical"
+                    android:padding="8dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Crafts"
+                        android:textSize="14sp"
+                        android:textColor="@color/course_text"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="✣ 121"
+                        android:textSize="14sp"
+                        android:textColor="@color/course_text"
+                        android:layout_marginTop="8dp"/>
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Business -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="84dp"
+                android:layout_columnWeight="1"
+                android:layout_margin="3dp"
+                android:orientation="horizontal"
+                android:background="@drawable/course_card">
+
+                <ImageView
+                    android:layout_width="63dp"
+                    android:layout_height="84dp"
+                    android:src="@drawable/business"
+                    android:scaleType="centerCrop"/>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:gravity="center_vertical"
+                    android:orientation="vertical"
+                    android:padding="8dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Business"
+                        android:textSize="14sp"
+                        android:textColor="@color/course_text"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="✣ 78"
+                        android:textSize="14sp"
+                        android:textColor="@color/course_text"
+                        android:layout_marginTop="8dp"/>
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Culinary -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="84dp"
+                android:layout_columnWeight="1"
+                android:layout_margin="3dp"
+                android:orientation="horizontal"
+                android:background="@drawable/course_card">
+
+                <ImageView
+                    android:layout_width="63dp"
+                    android:layout_height="84dp"
+                    android:src="@drawable/culinary"
+                    android:scaleType="centerCrop"/>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:gravity="center_vertical"
+                    android:orientation="vertical"
+                    android:padding="8dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Culinary"
+                        android:textSize="14sp"
+                        android:textColor="@color/course_text"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="✣ 118"
+                        android:textSize="14sp"
+                        android:textColor="@color/course_text"
+                        android:layout_marginTop="8dp"/>
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Design -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="84dp"
+                android:layout_columnWeight="1"
+                android:layout_margin="3dp"
+                android:orientation="horizontal"
+                android:background="@drawable/course_card">
+
+                <ImageView
+                    android:layout_width="63dp"
+                    android:layout_height="84dp"
+                    android:src="@drawable/design"
+                    android:scaleType="centerCrop"/>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:gravity="center_vertical"
+                    android:orientation="vertical"
+                    android:padding="8dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Design"
+                        android:textSize="14sp"
+                        android:textColor="@color/course_text"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="✣ 423"
+                        android:textSize="14sp"
+                        android:textColor="@color/course_text"
+                        android:layout_marginTop="8dp"/>
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Ecology -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="84dp"
+                android:layout_columnWeight="1"
+                android:layout_margin="3dp"
+                android:orientation="horizontal"
+                android:background="@drawable/course_card">
+
+                <ImageView
+                    android:layout_width="63dp"
+                    android:layout_height="84dp"
+                    android:src="@drawable/ecology"
+                    android:scaleType="centerCrop"/>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:gravity="center_vertical"
+                    android:orientation="vertical"
+                    android:padding="8dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Ecology"
+                        android:textSize="14sp"
+                        android:textColor="@color/course_text"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="✣ 28"
+                        android:textSize="14sp"
+                        android:textColor="@color/course_text"
+                        android:layout_marginTop="8dp"/>
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Engineering -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="84dp"
+                android:layout_columnWeight="1"
+                android:layout_margin="3dp"
+                android:orientation="horizontal"
+                android:background="@drawable/course_card">
+
+                <ImageView
+                    android:layout_width="63dp"
+                    android:layout_height="84dp"
+                    android:src="@drawable/engineering"
+                    android:scaleType="centerCrop"/>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:gravity="center_vertical"
+                    android:orientation="vertical"
+                    android:padding="8dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Engineering"
+                        android:textSize="13sp"
+                        android:textColor="@color/course_text"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="✣ 67"
+                        android:textSize="14sp"
+                        android:textColor="@color/course_text"
+                        android:layout_marginTop="8dp"/>
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Fashion -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="84dp"
+                android:layout_columnWeight="1"
+                android:layout_margin="3dp"
+                android:orientation="horizontal"
+                android:background="@drawable/course_card">
+
+                <ImageView
+                    android:layout_width="63dp"
+                    android:layout_height="84dp"
+                    android:src="@drawable/fashion"
+                    android:scaleType="centerCrop"/>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:gravity="center_vertical"
+                    android:orientation="vertical"
+                    android:padding="8dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Fashion"
+                        android:textSize="14sp"
+                        android:textColor="@color/course_text"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="✣ 92"
+                        android:textSize="14sp"
+                        android:textColor="@color/course_text"
+                        android:layout_marginTop="8dp"/>
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Finance -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="84dp"
+                android:layout_columnWeight="1"
+                android:layout_margin="3dp"
+                android:orientation="horizontal"
+                android:background="@drawable/course_card">
+
+                <ImageView
+                    android:layout_width="63dp"
+                    android:layout_height="84dp"
+                    android:src="@drawable/finance"
+                    android:scaleType="centerCrop"/>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:gravity="center_vertical"
+                    android:orientation="vertical"
+                    android:padding="8dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Finance"
+                        android:textSize="14sp"
+                        android:textColor="@color/course_text"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="✣ 100"
+                        android:textSize="14sp"
+                        android:textColor="@color/course_text"
+                        android:layout_marginTop="8dp"/>
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Film -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="84dp"
+                android:layout_columnWeight="1"
+                android:layout_margin="3dp"
+                android:orientation="horizontal"
+                android:background="@drawable/course_card">
+
+                <ImageView
+                    android:layout_width="63dp"
+                    android:layout_height="84dp"
+                    android:src="@drawable/film"
+                    android:scaleType="centerCrop"/>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:gravity="center_vertical"
+                    android:orientation="vertical"
+                    android:padding="8dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Film"
+                        android:textSize="14sp"
+                        android:textColor="@color/course_text"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="✣ 165"
+                        android:textSize="14sp"
+                        android:textColor="@color/course_text"
+                        android:layout_marginTop="8dp"/>
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Gaming -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="84dp"
+                android:layout_columnWeight="1"
+                android:layout_margin="3dp"
+                android:orientation="horizontal"
+                android:background="@drawable/course_card">
+
+                <ImageView
+                    android:layout_width="63dp"
+                    android:layout_height="84dp"
+                    android:src="@drawable/gaming"
+                    android:scaleType="centerCrop"/>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:gravity="center_vertical"
+                    android:orientation="vertical"
+                    android:padding="8dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Gaming"
+                        android:textSize="14sp"
+                        android:textColor="@color/course_text"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="✣ 37"
+                        android:textSize="14sp"
+                        android:textColor="@color/course_text"
+                        android:layout_marginTop="8dp"/>
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Geology -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="84dp"
+                android:layout_columnWeight="1"
+                android:layout_margin="3dp"
+                android:orientation="horizontal"
+                android:background="@drawable/course_card">
+
+                <ImageView
+                    android:layout_width="63dp"
+                    android:layout_height="84dp"
+                    android:src="@drawable/geology"
+                    android:scaleType="centerCrop"/>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:gravity="center_vertical"
+                    android:orientation="vertical"
+                    android:padding="8dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Geology"
+                        android:textSize="14sp"
+                        android:textColor="@color/course_text"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="✣ 290"
+                        android:textSize="14sp"
+                        android:textColor="@color/course_text"
+                        android:layout_marginTop="8dp"/>
+                </LinearLayout>
+            </LinearLayout>
+
+        </GridLayout>
+
+    </LinearLayout>
+</ScrollView>
