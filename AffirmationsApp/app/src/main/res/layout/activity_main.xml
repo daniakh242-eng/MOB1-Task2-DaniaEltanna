@@ -1,0 +1,95 @@
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/screen_background"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="14dp">
+
+        <!-- First Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/card_background"
+            android:layout_marginBottom="20dp"
+            android:clipToOutline="true">
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="210dp"
+                android:src="@drawable/beach"
+                android:scaleType="centerCrop"
+                android:contentDescription="Beach sunset" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="I am strong."
+                android:textSize="27sp"
+                android:textColor="@color/card_text"
+                android:padding="20dp" />
+
+        </LinearLayout>
+
+        <!-- Second Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/card_background"
+            android:layout_marginBottom="20dp"
+            android:clipToOutline="true">
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="210dp"
+                android:src="@drawable/lake"
+                android:scaleType="centerCrop"
+                android:contentDescription="Peaceful lake" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="I believe in myself."
+                android:textSize="27sp"
+                android:textColor="@color/card_text"
+                android:padding="20dp" />
+
+        </LinearLayout>
+
+        <!-- Third Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/card_background"
+            android:layout_marginBottom="20dp"
+            android:clipToOutline="true">
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="210dp"
+                android:src="@drawable/mountain"
+                android:scaleType="centerCrop"
+                android:contentDescription="Mountain sunset" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Each day is a new opportunity."
+                android:textSize="27sp"
+                android:textColor="@color/card_text"
+                android:padding="20dp" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>
